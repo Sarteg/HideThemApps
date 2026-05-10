@@ -1,0 +1,7 @@
+.build/
+*.app/
+*.icns
+.DS_Store
+*.o
+*.d
+*.dia
